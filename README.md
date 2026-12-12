@@ -1,17 +1,23 @@
 # flutter_car_installment_app
 
-A new Flutter project.
+Appication คำนวณค่างวดรถ
 
-## Getting Started
+คำนวณค่ารถรจาก **ราคารถ จำนวนเงินดาวน์ ระยะเวลาผ่อน ดอกเบี้ยต่อปี**
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## ScreenShots 🚜🚲🏎️
+<kbd>
+<img width="250" alt="localhost_62219_(iPhone 16) (1)" src="https://github.com/user-attachments/assets/b0b9b84e-15e2-4a95-a6bd-6550c0e7ce13" />
+</kbd>
+<kbd>
+<img width="250" alt="localhost_62219_(iPhone 16) (2)" src="https://github.com/user-attachments/assets/8d7f3000-8ae5-4122-9a72-0f3de3971052" />
+</kbd>
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<br></br>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<kbd>
+<img width="250" alt="localhost_62219_(iPhone 16) (4)" src="https://github.com/user-attachments/assets/9c3a9c63-260c-47be-861f-f47c0bc5533d" />
+</kbd>
+<kbd>
+<img width="250" alt="localhost_62219_(iPhone 16) (3)" src="https://github.com/user-attachments/assets/d589fa73-7e9c-45cb-b865-839953322a36" />
+</kbd>
